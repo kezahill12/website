@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Transform Your Life - Fitness Sessions</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+
+<!-- Stylesheet -->
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Registration Modal -->
+<div id="registrationModal" class="modal active" role="dialog" aria-modal="true" aria-labelledby="registerTitle" tabindex="-1">
+  <div class="modal-content">
+    <h2 id="registerTitle">Register to Transform Your Life</h2>
+    <form id="registrationForm" aria-describedby="registerDesc">
+      <p id="registerDesc" class="description">Please register before selecting a session or playing music.</p>
+      <input type="text" id="regName" name="regName" placeholder="Full Name" required />
+      <input type="email" id="regEmail" name="regEmail" placeholder="Email Address" required />
+      <input type="password" id="regPassword" name="regPassword" placeholder="Password (min 6 characters)" minlength="6" required />
+      <button type="submit" class="btn-primary">Register</button>
+    </form>
+  </div>
+</div>
+
+<!-- Main Site Content hidden initially -->
+<div id="mainContent" class="hidden">
+
+  <header class="hero-section container">
+    <h1>Transform Your Life</h1>
+    <h2>One Session at a Time</h2>
+    <p>Join our community fitness sessions and wellness program. Exercises, hydration, rest, and friends together.</p>
+    <div class="btn-group">
+      <button id="btn-get-started" class="btn-primary">Get Started Today</button>
+      <button id="btn-view-schedule" class="btn-secondary">View Schedule</button>
+    </div>
+    <div class="hero-illustration">
+      <img src="https://img.icons8.com/external-flat-juicy-fish/96/4caf50/external-workout-fitness-and-health-flat-flat-juicy-fish.png" alt="Workout Illustration" />
+    </div>
+  </header>
+
+  <section class="weekly-sessions container" id="weekly">
+    <h3>Weekly Sessions</h3>
+    <p class="section-subtitle">Join us every Friday for energizing morning and evening workout sessions across Kigali.</p>
+    <div class="session-cards">
+      <article class="session-card morning">
+        <div class="icon">☀️</div>
+        <h4>Morning Session</h4>
+        <time datetime="05:00-06:00">5:00 - 6:00 AM</time>
+        <p>Start your day with energy</p>
+      </article>
+      <article class="session-card evening">
+        <div class="icon">🌙</div>
+        <h4>Evening Session</h4>
+        <time datetime="17:00-18:00">5:00 - 6:00 PM</time>
+        <p>Unwind after your day</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="locations container">
+    <h3>Our Locations Across Kigali</h3>
+    <div class="location-grid">
+      <article class="location-card active" data-info="Located at KG 76 Ave, Kicukiro, Kigali. Spacious complex with modern equipment.">
+        <div class="location-icon" aria-label="Location pin">📍</div>
+        <h4>Kicukiro Sports Complex</h4>
+        <address>KG 76 Ave, Kicukiro</address>
+      </article>
+      <article class="location-card" data-info="Community-focused wellness center at No 78 Ave, Kanombe.">
+        <div class="location-icon" aria-label="Gym">🏋️‍♂️</div>
+        <h4>nyarugenge Centre</h4>
+        <address>KN 78 Ave, nyarugenge</address>
+      </article>
+      <article class="location-card" data-info="Open green space at Av 44 St, Remera for outdoor activities.">
+        <div class="location-icon" aria-label="Park">🌳</div>
+        <h4>gasabo City Park</h4>
+        <address>KG 44 St, gasabo</address>
+      </article>
+    </div>
+    <div class="location-info-box" aria-live="polite">
+      <p></p>
+    </div>
+  </section>
+
+  <section class="workout-playlists container">
+    <h3>Workout Playlists</h3>
+    <p class="section-subtitle">Stay motivated with our curated music playlists for every session.</p>
+
+    <div class="playlist-group">
+      <div class="playlist-section" data-playlist="morning">
+        <h4>Morning Energy Boost</h4>
+        <div class="track" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+          <span>Sunshine</span>
+          <button class="play-btn" aria-label="Play Sunshine" disabled>►</button>
+        </div>
+        <div class="track" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3">
+          <span>Fresh Air</span>
+          <button class="play-btn" aria-label="Play Fresh Air" disabled>►</button>
+        </div>
+      </div>
+
+      <div class="playlist-section" data-playlist="evening">
+        <h4>Evening Wind Down</h4>
+        <div class="track" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3">
+          <span>Soft Breeze</span>
+          <button class="play-btn" aria-label="Play Soft Breeze" disabled>►</button>
+        </div>
+        <div class="track" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3">
+          <span>Peaceful Night</span>
+          <button class="play-btn" aria-label="Play Peaceful Night" disabled>►</button>
+        </div>
+      </div>
+
+      <div class="playlist-section" data-playlist="high-intensity">
+        <h4>High Intensity Mix</h4>
+        <div class="track" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3">
+          <span>Pump It Up</span>
+          <button class="play-btn" aria-label="Play Pump It Up" disabled>►</button>
+        </div>
+        <div class="track" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3">
+          <span>Run Faster</span>
+          <button class="play-btn" aria-label="Play Run Faster" disabled>►</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="daily-health-tips container">
+    <h3>Daily Health Tips</h3>
+    <p>Drink at least 8 glasses of water daily. Add a glass before and after each workout.</p>
+    <div class="tips-icons">
+      <div>
+        <img src="https://img.icons8.com/ios-filled/64/4caf50/water-bottle.png" alt="Water Bottle Icon" />
+        <span>Stay Hydrated</span>
+      </div>
+      <div>
+        <img src="https://img.icons8.com/ios-filled/64/4caf50/sleeping-in-bed.png" alt="Sleep Icon" />
+        <span>Rest Well</span>
+      </div>
+      <div>
+        <img src="https://img.icons8.com/ios-filled/64/4caf50/apple.png" alt="Healthy Eating Icon" />
+        <span>Eat Healthy</span>
+      </div>
+    </div>
+  </section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <section class="get-in-touch">
+      <h3>Get in Touch</h3>
+      <p>Have questions? We're here to help you start your wellness journey.</p>
+      <div class="contact-cards">
+        <div class="contact-card">
+          <div class="contact-icon" aria-hidden="true">📧</div>
+          <a href="mailto:info@fitness.com">info@fitness.com</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon" aria-hidden="true">📞</div>
+          <a href="tel:+250123456789">+250 123 456 789</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon" aria-hidden="true">💬</div>
+          <a href="#">Chat with Us</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer-action">
+      <button id="btn-register" class="btn-primary large-btn">
+        Register for Coaching – Just 1 GP
+      </button>
+      <p class="community-text">
+        Join our community for expert coaching for better health, fitness, and wellness.
+      </p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2024 Transform Your Life | All Rights Reserved</p>
+    </div>
+  </div>
+</footer>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

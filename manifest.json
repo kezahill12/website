@@ -1,0 +1,21 @@
+{
+  "name": "Transform Your Life Fitness",
+  "short_name": "TransformLife",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#4a8534",
+  "theme_color": "#4a8534",
+  "description": "Join our community fitness sessions and wellness program - One session at a time.",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
